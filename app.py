@@ -348,12 +348,12 @@ default_roster = pd.DataFrame({
 })
 
 default_timeoff = pd.DataFrame({
-    "Title": ["Christmas", "Team Meeting", "Team Meeting", "Team Meeting"],
-    "Start Date": ["2026-12-21", "2026-12-01", "2026-12-08", "2026-12-15"],
-    "End Date": ["2026-12-31", "2026-12-01", "2026-12-08", "2026-12-15"],
-    "Start Time": ["", "09:00 AM", "09:00 AM", "09:00 AM"],
-    "End Time": ["", "10:30 AM", "10:30 AM", "10:30 AM"],
-    "Instructor": ["", "", "", ""]
+    "Title": ["New Years", "Team Meeting", "Team Meeting", "Team Meeting"],
+    "Start Date": ["2027-01-01", "2027-01-05", "2027-01-12", "2027-01-19", "2027-01-19"],
+    "End Date": ["2026-12-31", "2026-12-01", "2026-12-08", "2026-12-15", "2027-01-19"],
+    "Start Time": ["", "09:00 AM", "09:00 AM", "09:00 AM", "09:00 AM"],
+    "End Time": ["", "10:30 AM", "10:30 AM", "10:30 AM", "10:30 AM"],
+    "Instructor": ["", "", "", "", ""]
 })
 
 default_locations = pd.DataFrame({"Locations": ["SHB 835", "SHB 865", "JHR G10", "JHR G11", "Online"]})
@@ -418,11 +418,11 @@ with colB:
 # --- Sidebar & Generation ---
 st.sidebar.header("🗓️ Scheduling Controls")
 session_mode = st.sidebar.toggle("Session Mode (Mon-Fri)", value=True, help="ON = Session (Mon-Fri). OFF = Interim (Tue-Thu).")
-target_year = st.sidebar.number_input("Target Year", min_value=2024, max_value=2050, value=2026)
-target_month = st.sidebar.selectbox("Target Month", range(1, 13), index=11, format_func=lambda x: calendar.month_name[x])
+target_year = st.sidebar.number_input("Target Year", min_value=2024, max_value=2050, value=2027)
+target_month = st.sidebar.selectbox("Target Month", range(1, 13), index=0, format_func=lambda x: calendar.month_name[x])
 
 # Max Daily Class Cap Slider
-max_daily_cap = st.sidebar.slider("Max Classes per Day", min_value=1, max_value=6, value=3, help="Enforces a maximum threshold of classes scheduled on any single day.")
+max_daily_cap = st.sidebar.slider("Max Classes per Day", min_value=1, max_value=6, value=4, help="Enforces a maximum threshold of classes scheduled on any single day.")
 
 generate_btn = st.sidebar.button("🚀 Generate Schedule", type="primary", use_container_width=True)
 
