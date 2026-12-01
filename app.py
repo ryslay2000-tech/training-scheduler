@@ -348,7 +348,7 @@ default_roster = pd.DataFrame({
 })
 
 default_timeoff = pd.DataFrame({
-    "Title": ["New Years", "Team Meeting", "Team Meeting", "Team Meeting"],
+    "Title": ["New Years", "Team Meeting", "Team Meeting", "Team Meeting", "Team Meeting"],
     "Start Date": ["2027-01-01", "2027-01-05", "2027-01-12", "2027-01-19", "2027-01-19"],
     "End Date": ["2026-12-31", "2026-12-01", "2026-12-08", "2026-12-15", "2027-01-19"],
     "Start Time": ["", "09:00 AM", "09:00 AM", "09:00 AM", "09:00 AM"],
