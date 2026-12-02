@@ -353,7 +353,7 @@ default_timeoff = pd.DataFrame({
     "End Date": ["2027-01-01", "2027-01-12", "2027-01-05", "2027-01-12", "2027-01-19", "2027-01-19", "2027-01-13", "2027-01-13", "2027-01-13", "2027-01-14"],
     "Start Time": ["", "", "09:00 AM", "09:00 AM", "09:00 AM", "09:00 AM", "9:15 AM", "10:00 AM", "1:00 PM", "10:00 AM"],
     "End Time": ["", "", "10:30 AM", "10:30 AM", "10:30 AM", "10:30 AM", "9:45", "11:30 AM", "3:00 PM", "12:00 PM"],
-    "Instructor": ["", "", "", "", "", ""]
+    "Instructor": ["", "", "", "", "", "", "Jamila, Lisa", "Jamila, Lisa", "Jamila, Jeb", "Lisa, Jeb"]
 })
 
 default_locations = pd.DataFrame({"Locations": ["SHB 835", "SHB 865", "JHR G10", "JHR G11", "Online"]})
