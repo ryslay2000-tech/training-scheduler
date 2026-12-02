@@ -336,7 +336,7 @@ st.markdown("Edit your data, select your scheduling mode, then click generate.")
 # --- Default Fallback Data Definitions ---
 default_catalog = pd.DataFrame({
     "Title": ["CMS", "CMS Online", "TLIS", "TLIS Online", "LMS-H", "LMS-S", "LMS-C", "LMS Online", "LMS-C Online", "LDR-S", "LDR-H", "LDR Online", "LASSO", "LASSO Online", "Word ADA", "Word ADA Online", "CapCentral", "CapCentral Online", "Adobe ADA", "Adobe ADA Online"],
-    "Frequency": [3,2,3,2,3,3,2,2,1,3,3,2,3,3,3,1,1,1,1,1],
+    "Frequency": [8,4,8,4,4,4,4,4,3,4,4,4,8,4,3,2,8,4,1,1],
     "Duration": [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 0.5, 0.5, 0.5, 0.5, 0.5, 1.0, 1.0, 1.0, 1.0, 2.0, 2.0],
     "Default Location": ["SHB 835", "Online", "SHB 865", "Online", "JHR G11", "SHB 835", "SHB 865", "Online", "Online", "SHB 865", "JHR G10", "Online", "JHR G11", "Online", "JHR G10", "Online", "SHB 835", "Online", "SHB 835", "Online"]
 })
@@ -344,16 +344,16 @@ default_catalog = pd.DataFrame({
 default_roster = pd.DataFrame({
     "Title": ["Jeb", "Joel", "Lisa", "Ryan", "Jamila"],
     "Email Address": ["Jeb.Callan@tlc.texas.gov", "Joel.Corral@tlc.texas.gov", "Lisa.Flores@tlc.texas.gov", "Ryan.Slaymaker@tlc.texas.gov", "Jamila.Shaw@tlc.texas.gov"],
-    "QualifiedClasses": ["CMS, CMS Online, TLIS, TLIS Online, LMS-H, LMS-S, LMS-C, LMS Online, LMS-C Online, LDR-S, LDR-H, LDR Online, LASSO, LASSO Online, Word ADA, Word ADA Online, CapCentral, CapCentral Online", "TLIS, TLIS Online, LDR-S, LDR-H, LDR Online, LASSO, LASSO Online, Word ADA, Word ADA Online, CapCentral, CapCentral Online", "TLIS, TLIS Online, LMS-H, LMS-S, LMS-C, LMS Online, LMS-C Online, LDR-S, LDR-H, LDR Online, LASSO, LASSO Online, CapCentral, CapCentral Online", "Adobe ADA, Adobe ADA Online", "CMS, CMS Online, TLIS, TLIS Online, LDR-S, LDR-H, LDR Online, LASSO, LASSO Online, Word ADA, Word ADA Online, CapCentral, CapCentral Online"]
+    "QualifiedClasses": ["CMS, CMS Online, TLIS, TLIS Online, LMS-H, LMS-S, LMS-C, LMS Online, LMS-C Online, LDR-S, LDR-H, LDR Online, LASSO, LASSO Online, Word ADA, Word ADA Online, CapCentral, CapCentral Online", "TLIS, TLIS Online, LDR-S, LDR-H, LDR Online, LASSO, LASSO Online, Word ADA, Word ADA Online, CapCentral, CapCentral Online", "TLIS, TLIS Online, LMS-H, LMS-S, LMS-C, LMS Online, LMS-C Online, LDR-S, LDR-H, LDR Online, LASSO, LASSO Online, CapCentral, CapCentral Online", "Adobe ADA, Adobe ADA Online", "CMS, CMS Online, TLIS, TLIS Online, LDR-S, LDR-H, LDR Online, LASSO, LASSO Online, Word ADA, Word ADA Online, CapCentral, CapCentral Online, LMS-H, LMS-S, LMS Online"]
 })
 
 default_timeoff = pd.DataFrame({
-    "Title": ["New Years", "Team Meeting", "Team Meeting", "Team Meeting", "Team Meeting"],
-    "Start Date": ["2027-01-01", "2027-01-05", "2027-01-12", "2027-01-19", "2027-01-19"],
-    "End Date": ["2027-01-01", "2027-01-05", "2027-01-12", "2027-01-19", "2027-01-19"],
-    "Start Time": ["", "09:00 AM", "09:00 AM", "09:00 AM", "09:00 AM"],
-    "End Time": ["", "10:30 AM", "10:30 AM", "10:30 AM", "10:30 AM"],
-    "Instructor": ["", "", "", "", ""]
+    "Title": ["New Years", "Opening Day", "Team Meeting", "Team Meeting", "Team Meeting", "Team Meeting"],
+    "Start Date": ["2027-01-01", "2027-01-12", "2027-01-05", "2027-01-12", "2027-01-19", "2027-01-19"],
+    "End Date": ["2027-01-01", "2027-01-12", "2027-01-05", "2027-01-12", "2027-01-19", "2027-01-19"],
+    "Start Time": ["", "", "09:00 AM", "09:00 AM", "09:00 AM", "09:00 AM"],
+    "End Time": ["", "", "10:30 AM", "10:30 AM", "10:30 AM", "10:30 AM"],
+    "Instructor": ["", "", "", "", "", ""]
 })
 
 default_locations = pd.DataFrame({"Locations": ["SHB 835", "SHB 865", "JHR G10", "JHR G11", "Online"]})
