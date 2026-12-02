@@ -422,7 +422,7 @@ target_year = st.sidebar.number_input("Target Year", min_value=2024, max_value=2
 target_month = st.sidebar.selectbox("Target Month", range(1, 13), index=0, format_func=lambda x: calendar.month_name[x])
 
 # Max Daily Class Cap Slider
-max_daily_cap = st.sidebar.slider("Max Classes per Day", min_value=1, max_value=8, value=8, help="Enforces a maximum threshold of classes scheduled on any single day.")
+max_daily_cap = st.sidebar.slider("Max Classes per Day", min_value=1, max_value=10, value=8, help="Enforces a maximum threshold of classes scheduled on any single day.")
 
 generate_btn = st.sidebar.button("🚀 Generate Schedule", type="primary", use_container_width=True)
 
